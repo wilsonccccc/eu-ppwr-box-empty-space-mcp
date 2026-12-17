@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU PPWR Void-Ratio Audit Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Audit Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

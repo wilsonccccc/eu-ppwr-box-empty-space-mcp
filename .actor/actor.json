@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-ppwr-box-empty-space-mcp",
+  "title": "EU PPWR (2025/40) 50% Empty Space Void-Ratio & Box Fleet Optimizer (MCP Server)",
+  "description": "Zero-Playwright Pay-Per-Event & MCP-ready EU Packaging and Packaging Waste Regulation (EU 2025/40) calculator: audits 50% max empty space ratio (treating bubble wrap/air pillows/paper fill as empty space under Art. 24), checks Art. 10 minimization, and selects optimal carton sizes.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "payPerEvent": "./pay_per_event.json",
+  "mcpReady": true,
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 180
+  },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "EU PPWR Void-Ratio & Carton Optimization Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["mode", "verdict", "skusChecked", "over50PctVoidCount", "avgVoidRatioPct", "recommendedCartons", "findings"]
+          }
+        }
+      }
+    }
+  }
+}

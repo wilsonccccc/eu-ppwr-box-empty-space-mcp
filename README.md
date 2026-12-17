@@ -1,0 +1,41 @@
+# EU PPWR (2025/40) 50% Empty Space Void-Ratio & Box Fleet Optimizer (`flyinghippo/eu-ppwr-box-empty-space-mcp`)
+
+Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for EU e-commerce brands, Amazon EU sellers, and 3PL warehouses under **Regulation (EU) 2025/40 (PPWR)**. Calculates exact empty-space percentages `(V_pack - V_prod) / V_pack` (counting bubble wrap, air pillows, and paper fill strictly as empty space under Article 24), flags >50% void violations, and picks minimal-waste 3D cartons for Article 10 packaging minimization technical files (applicable August 12, 2026).
+
+## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "eu-ppwr-box-empty-space-mcp": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.apify.com/?actors=flyinghippo/eu-ppwr-box-empty-space-mcp"]
+    }
+  }
+}
+```
+
+Or run locally via stdio without cloud dependencies:
+
+```bash
+node src/main.mjs --mcp-stdio
+```
+
+## Pay-Per-Event Pricing & MCP Tools
+
+| Tool / PPE Event | Price (USD) | Deterministic 3D Geometry Check |
+|---|---|---|
+| `actor-start` | `$0.0005` | Actor startup / MCP initialization |
+| `ppwr-void-ratio-audit` | `$0.003` | Computes void percentage per SKU, catches Art. 24 void-fill classification mistakes, and flags >50% empty-space risks |
+| `box-fleet-optimizer` | `$0.005` | Matches SKUs across 6 orthogonal rotations against your carton catalog to cut wasted air volume and freight dimensional weight |
+
+## Offline Compliance Kits & Notice
+
+- Offline EU Compliance Suites ($59 PPWR / $49–$149 Vaults): https://tryouraitools.com/kit/
+- 100% deterministic 3D geometry & regulatory rule mapping; verify national Member State packaging producer obligations locally.
+
+## Local Verification
+
+```bash
+npm test
+```

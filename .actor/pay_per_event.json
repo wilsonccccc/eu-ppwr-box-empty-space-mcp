@@ -1,0 +1,21 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "ppwr-void-ratio-audit": {
+      "eventTitle": "EU PPWR Art. 10 & 24 Empty Space Ratio Audit",
+      "eventDescription": "Computes exact (V_pack - V_prod) / V_pack <= 50% ratios treating bubble wrap/air pillows/paper fill as empty space.",
+      "eventPriceUsd": 0.003
+    },
+    "box-fleet-optimizer": {
+      "eventTitle": "3D Right-Sizing Carton Fleet Optimizer",
+      "eventDescription": "Matches SKUs across 6 orthogonal orientations against candidate boxes to drop empty space below 50% and reduce wasted air.",
+      "eventPriceUsd": 0.005
+    }
+  }
+}

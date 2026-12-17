@@ -1,0 +1,43 @@
+{
+  "title": "EU PPWR Void-Ratio & Carton Optimizer Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Audit Mode",
+      "type": "string",
+      "editor": "select",
+      "description": "Select Art. 24 empty-space audit, carton fleet optimizer, or batch_all.",
+      "enum": ["ppwr-void-ratio-audit", "box-fleet-optimizer", "batch_all"],
+      "default": "batch_all"
+    },
+    "shipments": {
+      "title": "SKUs & Outer Box Dimensions (mm)",
+      "type": "array",
+      "editor": "json",
+      "description": "Array of { sku, prodLmm, prodWmm, prodHmm, boxId, boxLmm, boxWmm, boxHmm, voidFillCountsAsProduct? }.",
+      "default": [
+        { "sku": "SKU-DEMO-01", "prodLmm": 180, "prodWmm": 120, "prodHmm": 80, "boxId": "CARTON-LARGE", "boxLmm": 350, "boxWmm": 250, "boxHmm": 160 }
+      ]
+    },
+    "candidateBoxes": {
+      "title": "Available Carton Catalog (Optional)",
+      "type": "array",
+      "editor": "json",
+      "description": "Optional array of { boxId, innerLmm, innerWmm, innerHmm } for box-fleet-optimizer.",
+      "default": [
+        { "boxId": "EU-S1", "innerLmm": 220, "innerWmm": 150, "innerHmm": 100 },
+        { "boxId": "EU-M1", "innerLmm": 300, "innerWmm": 220, "innerHmm": 140 },
+        { "boxId": "EU-L1", "innerLmm": 400, "innerWmm": 300, "innerHmm": 200 }
+      ]
+    },
+    "allowRotation": {
+      "title": "Allow Orthogonal 3D Rotation Inside Carton",
+      "type": "boolean",
+      "editor": "checkbox",
+      "description": "Check all 6 3D orientations when matching SKUs to candidate boxes.",
+      "default": true
+    }
+  },
+  "required": ["shipments"]
+}
