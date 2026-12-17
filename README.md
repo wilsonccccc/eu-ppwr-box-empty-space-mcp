@@ -1,5 +1,9 @@
 # EU PPWR (2025/40) 50% Empty Space Void-Ratio & Box Fleet Optimizer (`flyinghippo/eu-ppwr-box-empty-space-mcp`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/eu-ppwr-box-empty-space-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/eu-ppwr-box-empty-space-mcp)
+
+> 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/eu-ppwr-box-empty-space-mcp](https://glama.ai/mcp/servers/xiaomo945/eu-ppwr-box-empty-space-mcp).
+
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for EU e-commerce brands, Amazon EU sellers, and 3PL warehouses under **Regulation (EU) 2025/40 (PPWR)**. Calculates exact empty-space percentages `(V_pack - V_prod) / V_pack` (counting bubble wrap, air pillows, and paper fill strictly as empty space under Article 24), flags >50% void violations, and picks minimal-waste 3D cartons for Article 10 packaging minimization technical files (applicable August 12, 2026).
 
 - **Free Zero-Upload Browser Tools**: [EU PPWR Void-Fill Box Auditor](https://tryouraitools.com/tools/ppwr-void-fill-auditor/) · [Compliance Hub](https://tryouraitools.com/kit/)
