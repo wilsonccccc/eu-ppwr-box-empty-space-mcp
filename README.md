@@ -6,7 +6,7 @@
 
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for EU e-commerce brands, Amazon EU sellers, and 3PL warehouses under **Regulation (EU) 2025/40 (PPWR)**. Calculates exact empty-space percentages `(V_pack - V_prod) / V_pack` (counting bubble wrap, air pillows, and paper fill strictly as empty space under Article 24), flags >50% void violations, and picks minimal-waste 3D cartons for Article 10 packaging minimization technical files (applicable August 12, 2026).
 
-- **Free Zero-Upload Browser Tools**: [EU PPWR Void-Fill Box Auditor](https://tryouraitools.com/tools/ppwr-void-fill-auditor/) · [Compliance Hub](https://tryouraitools.com/kit/)
+- **Free Zero-Upload Browser Tools**: [EU PPWR Void-Fill Box Auditor](https://tryouraitools.com/tools/ppwr-void-fill-auditor/) · [FBA 60-Day Reimbursement Auditor](https://tryouraitools.com/tools/fba-reimbursement-auditor/) · [Compliance Hub](https://tryouraitools.com/kit/)
 - **Offline Compliance Packs (One-Time Commercial License)**: [**FBA 60-Day Reimbursement + EU PPWR Kit ($59 Gumroad)**](https://9062378722276.gumroad.com/l/2027-fba-60day-reimbursement-eu-ppwr-kit) · [EU GPSR + PPWR Compliance Pack (Gumroad)](https://9062378722276.gumroad.com/l/eu-gpsr-ppwr-compliance-pack) · [**`BP1` All-Access B2B Suite ($149 Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG)
 
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
